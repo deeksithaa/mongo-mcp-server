@@ -1,0 +1,11 @@
+node_modules
+package-lock.json
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+.idea/
+*.swp
+*.swo
+build/

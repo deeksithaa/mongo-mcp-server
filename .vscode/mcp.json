@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "mongo-mcp": {
+      "command": "npx",
+      "args": ["tsx", "${workspaceFolder}/src/index.ts"]
+    }
+  }
+}
